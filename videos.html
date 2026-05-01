@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multimedia Vault</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: #f0f4f8;
+            color: #243b53;
+        }
+
+        .container { max-width: 850px; margin: auto; text-align: center; }
+        
+        .media-card {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 35px;
+            border: 1px solid #e0f2f1;
+        }
+
+        h2 { color: #00796b; margin-top: 0; font-size: 1.5em; border-bottom: 2px solid #f0f4f8; padding-bottom: 10px; }
+
+        video, audio {
+            width: 100%;
+            border-radius: 15px;
+            margin: 15px 0;
+            outline: none;
+        }
+
+        /* Travel Insights Dashboard */
+        .insight-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .insight-box {
+            background: #f1f8f7;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: left;
+            border-left: 5px solid #1abc9c;
+            transition: 0.3s;
+        }
+
+        .insight-box:hover { background: #e0f2f1; transform: translateX(5px); }
+        .insight-box b { color: #004d40; display: block; margin-bottom: 5px; font-size: 1.1em; }
+        .insight-box p { margin: 0; color: #486581; font-size: 0.9em; line-height: 1.4; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 style="color: #102a43; letter-spacing: 2px;">COASTAL EXPERIENCE</h1>
+
+        <div class="media-card">
+            <h2>🎞️ Coastal Vibes in Motion</h2>
+            <video controls>
+                <source src="udupi.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p style="color: #627d98;"><i>A cinematic journey through the shores of Udupi and Mangalore.</i></p>
+        </div>
+
+        <div class="media-card">
+            <h2>🎧 The Sound of Serenity</h2>
+            <audio controls>
+                <source src="oceanwaves.mpeg" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p style="color: #627d98;"><i>Immerse yourself in the rhythmic ambient sounds of the Arabian Sea.</i></p>
+        </div>
+
+        <div class="media-card" style="border-top: 8px solid #1abc9c;">
+            <h2>🌍 Traveler's Insight</h2>
+            <div class="insight-grid">
+                <div class="insight-box">
+                    <b>☀️ Peak Season</b>
+                    <p>October to March offers the best weather for beach hopping and temple visits.</p>
+                </div>
+                <div class="insight-box">
+                    <b>🚌 Transport</b>
+                    <p>Local private buses are the fastest way to move between Mangalore, Udupi, and Puttur.</p>
+                </div>
+                <div class="insight-box">
+                    <b>🥥 Local Hydration</b>
+                    <p>Always try the fresh Tender Coconut (Yalaneeru) available at every corner!</p>
+                </div>
+                <div class="insight-box">
+                    <b>📸 Best Views</b>
+                    <p>Kaup Lighthouse at sunset and the Malpe Sea Walk offer the best photo opportunities.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

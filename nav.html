@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            /* Smooth gradient from your header teal to a deep coastal navy */
+            background: linear-gradient(180deg, #1abc9c 0%, #16a085 15%, #1a3a3a 100%);
+            margin: 0;
+            padding: 30px 15px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .sidebar-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar-header h3 {
+            font-size: 0.8em;
+            letter-spacing: 3px;
+            color: #e0f2f1;
+            text-transform: uppercase;
+            opacity: 0.8;
+            margin: 0;
+        }
+
+        /* The Menu Container */
+        .nav-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: #b2dfdb;
+            padding: 14px 20px;
+            border-radius: 15px;
+            font-size: 1em;
+            display: flex;
+            align-items: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: rgba(255, 255, 255, 0.05); /* Slight glass look */
+            border: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        /* The "Major" Interactive Change */
+        .nav-item:hover {
+            background: #ffffff;
+            color: #00796b;
+            transform: scale(1.05) translateX(10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .nav-item .icon {
+            margin-right: 15px;
+            font-size: 1.2em;
+            transition: transform 0.3s;
+        }
+
+        .nav-item:hover .icon {
+            transform: rotate(-10deg) scale(1.2);
+        }
+
+        .active-indicator {
+            margin-top: auto;
+            padding: 20px;
+            background: rgba(26, 188, 156, 0.1);
+            border-radius: 15px;
+            font-size: 0.75em;
+            text-align: center;
+            border: 1px dashed rgba(26, 188, 156, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar-header">
+        <h3>Menu</h3>
+    </div>
+
+    <div class="nav-menu">
+        <a href="home.html" target="mainFrame" class="nav-item">
+            <span class="icon">🏠</span> Home
+        </a>
+        <a href="puttur.html" target="mainFrame" class="nav-item">
+            <span class="icon">🎓</span> Puttur
+        </a>
+        <a href="cities.html" target="mainFrame" class="nav-item">
+            <span class="icon">🏢</span> Cities
+        </a>
+        <a href="beaches.html" target="mainFrame" class="nav-item">
+            <span class="icon">🏖️</span> Beaches
+        </a>
+        <a href="culture.html" target="mainFrame" class="nav-item">
+            <span class="icon">🍛</span> Culture
+        </a>
+        <a href="videos.html" target="mainFrame" class="nav-item">
+            <span class="icon">🎞️</span> Vault
+        </a>
+        <a href="gallery.html" target="mainFrame" class="nav-item">
+            <span class="icon">📸</span> Gallery
+        </a>
+        <a href="contact.html" target="mainFrame" class="nav-item">
+            <span class="icon">✉️</span> Contact
+        </a>
+    </div>
+
+    <div class="active-indicator" style="margin-top: 30px;">
+        <b>BCA Mini Project</b><br>
+        St. Philomena College
+    </div>
+
+</body>
+</html>

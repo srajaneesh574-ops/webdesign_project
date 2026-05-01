@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coastal Karnataka: The Big Six</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f4f8;
+            margin: 0;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header {
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: #102a43;
+            font-size: 2.2em;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* The Main Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 Columns like your photo */
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* The "Whole Box" Card */
+        .gallery-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            /* This makes the whole box lift with a smooth "pop" */
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            border: 1px solid transparent;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* HOVER EFFECT: Applied to the entire container */
+        .gallery-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 25px 50px rgba(26, 188, 156, 0.2);
+            border-color: #1abc9c;
+        }
+
+        /* Image Styling */
+        .gallery-card .img-container {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        /* Subtle Zoom on Image when Box is hovered */
+        .gallery-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Caption Styling inside the Box */
+        .caption {
+            padding: 20px;
+            background: white;
+            color: #334e68;
+            font-weight: 600;
+            font-size: 1em;
+            border-top: 1px solid #f0f4f8;
+        }
+
+        /* Secondary hover color for text */
+        .gallery-card:hover .caption {
+            color: #1abc9c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Coastal Karnataka: The Big Six</h1>
+    </div>
+
+    <div class="gallery-grid">
+        
+        <div class="gallery-card">
+            <div class="img-container">
+                <img src="surf.jpeg" alt="Mulki">
+            </div>
+            <div class="caption">Mulki: The Surf Capital</div>
+        </div>
+
+        <div class="gallery-card">
+            <div class="img-container">
+                <img src="puttur.jpeg" alt="Puttur">
+            </div>
+            <div class="caption">Puttur: Lush Agri-Trails</div>
+        </div>
+
+        <div class="gallery-card">
+            <div class="img-container">
+                <img src="ottinene.jpeg" alt="Ottinene">
+            </div>
+            <div class="caption">Ottinene: The Golden Overlook</div>
+        </div>
+
+        <div class="gallery-card">
+            <div class="img-container">
+                <img src="mary.jpeg" alt="St. Mary's">
+            </div>
+            <div class="caption">Udupi: St. Mary's Pillars</div>
+        </div>
+
+        <div class="gallery-card">
+            <div class="img-container">
+                <img src="malpe.jpeg" alt="Malpe">
+            </div>
+            <div class="caption">Malpe: The Sea Walk</div>
+        </div>
+
+        <div class="gallery-card">
+            <div class="img-container">
+                <img src="lighthouse.jpeg" alt="Kaup">
+            </div>
+            <div class="caption">Kaup: Iconic 100-Year Lighthouse</div>
+        </div>
+
+    </div>
+
+   </body>
+</html>

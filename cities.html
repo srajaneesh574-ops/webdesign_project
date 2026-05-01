@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coastal Twin Cities: Deep Dive</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: #f0f4f8;
+            color: #243b53;
+        }
+
+        .header { text-align: center; margin-bottom: 40px; }
+        .header h1 { color: #102a43; letter-spacing: 2px; text-transform: uppercase; margin: 0; }
+
+        .cities-wrapper {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .city-card {
+            flex: 1;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden; /* This makes the image corners round with the card */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* The Internal Header Image */
+        .city-header-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            border-bottom: 5px solid #1abc9c;
+        }
+
+        .city-content { padding: 30px; }
+        
+        .badge {
+            background: #e0f2f1;
+            color: #00796b;
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-size: 0.8em;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        h2 { margin: 0 0 15px 0; color: #102a43; font-size: 1.8em; }
+        
+        /* Table-like Content Structure */
+        .info-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        .info-table td { padding: 12px 0; border-bottom: 1px solid #f0f4f8; vertical-align: top; }
+        .info-table b { color: #00796b; display: block; margin-bottom: 3px; }
+        .info-table p { margin: 0; font-size: 0.95em; color: #486581; line-height: 1.5; }
+
+        .city-card:hover { transform: translateY(-10px); }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Coastal Twin Cities</h1>
+        <p>A Comparison of Commercial Might and Spiritual Splendor</p>
+    </div>
+
+    <div class="cities-wrapper">
+        <div class="city-card">
+            <div class="city-header-img" style="background-image: url('port.jpeg');"></div>
+            
+            <div class="city-content">
+                <span class="badge">Gateway of Karnataka</span>
+                <h2>Mangalore</h2>
+                
+                <table class="info-table">
+                    <tr>
+                        <td>
+                            <b>🚢 Connectivity Hub</b>
+                            <p>As the only city in Karnataka with Air, Sea, Road, and Rail connectivity, it serves as the state's primary maritime gateway.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <b>🏥 Educational Eminence</b>
+                            <p>A global destination for healthcare and technical education, housing prestigious medical colleges and the NITK institution.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <b>🏭 Industrial Core</b>
+                            <p>Home to major industries like MRPL, MCF, and the New Mangalore Port Trust, driving the regional economy.</p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="city-card" style="border-bottom: 5px solid #d35400;">
+            <div class="city-header-img" style="background-image: url('udupi.jpeg'); border-color: #d35400;"></div>
+            
+            <div class="city-content">
+                <span class="badge" style="background: #fff3e0; color: #d35400;">Spiritual Heritage</span>
+                <h2 style="color: #102a43;">Udupi</h2>
+                
+                <table class="info-table">
+                    <tr>
+                        <td>
+                            <b>🛕 Temple Architecture</b>
+                            <p>Centred around the 13th-century Sri Krishna Mutt, it is the cradle of the Daivata philosophy and the Ashta Mathas.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <b>🍽️ Culinary Birthplace</b>
+                            <p>The origin point of the world-famous "Udupi Cuisine," known for its strictly vegetarian and Satvik preparation methods.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <b>🏝️ Coastal Wonders</b>
+                            <p>Home to St. Mary's Island, a geological monument with unique hexagonal columns found nowhere else in India.</p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

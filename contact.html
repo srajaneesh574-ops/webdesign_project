@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Coastal Pulse</title>
+    <style>
+        body {
+            /* Coastal gradient inspired by AS9 */
+            background: linear-gradient(135deg, #00796b, #48c9b0); 
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .contact-container {
+            background: rgba(255, 255, 255, 0.9); /* Transparent glass effect */
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 550px;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        h2 { color: #00796b; text-align: center; margin-bottom: 25px; }
+
+        label { font-weight: bold; display: block; margin-top: 15px; color: #333; }
+
+        /* Form styling from AS9 */
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box; /* Ensures padding doesn't break width */
+        }
+
+        /* Focus effect from AS9 */
+        input:focus, textarea:focus {
+            border-color: #00796b;
+            box-shadow: 0 0 8px rgba(0, 121, 107, 0.3);
+            outline: none;
+            background-color: #e6f7ff; /* Highlight effect  */
+        }
+
+        .btn-group { display: flex; gap: 10px; margin-top: 25px; }
+
+        .btn {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn { background: #00796b; color: white; }
+        .reset-btn { background: #e74c3c; color: white; }
+
+        .btn:hover { opacity: 0.8; transform: translateY(-2px); }
+    </style>
+
+    <script>
+        // Form Validation Logic from AS7 and AS9
+        function validateForm() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let phone = document.getElementById("phone").value;
+            let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/; /*  */
+
+            // Name validation 
+            if (name.trim() == "") {
+                alert("Please enter your name.");
+                return false;
+            }
+
+            // Phone validation 
+            if (!/^[0-9]{10}$/.test(phone)) {
+                alert("Please enter a valid 10-digit phone number.");
+                return false;
+            }
+
+            // Email validation 
+            if (!email.match(emailPattern)) {
+                alert("Please enter a valid email address.");
+                return false;
+            }
+
+            alert("Form submitted successfully! Our Coastal Guide will contact you soon."); /* [cite: 52] */
+            return true;
+        }
+
+        function resetMsg() {
+            alert("Form has been reset."); /* [cite: 78] */
+        }
+    </script>
+</head>
+<body>
+
+<div class="contact-container">
+    <h2>📩 Plan Your Coastal Journey</h2>
+    <form onsubmit="return validateForm()">
+        
+        <label>Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label>Email Address:</label>
+        <input type="text" id="email" placeholder="example@mail.com" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" placeholder="10-digit mobile number" required>
+
+        <label>Preferred Destination:</label>
+        <select id="destination">
+            <option>Puttur</option>
+            <option>Mangalore</option>
+            <option>Udupi</option>
+            <option>Mulki (Surfing)</option>
+        </select>
+
+        <label>Your Message:</label>
+        <textarea id="message" rows="4" placeholder="Tell us what you want to explore..."></textarea>
+
+        <div class="btn-group">
+            <button type="submit" class="btn submit-btn">Send Inquiry</button>
+            <button type="reset" class="btn reset-btn" onclick="resetMsg()">Clear</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

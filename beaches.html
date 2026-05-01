@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e0f7fa 0%, #80deea 100%);
+            margin: 0;
+            padding: 40px;
+            color: #004d40;
+        }
+        
+        .header-section {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: #00796b;
+            margin: 0;
+            display: inline-block;
+            border-bottom: 5px solid #1abc9c;
+            padding-bottom: 10px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            /* Narrowed container to force 2x2 alignment */
+            max-width: 800px; 
+            margin: 0 auto;
+        }
+
+        .beach-card {
+            background: rgba(255, 255, 255, 0.95);
+            /* Set width to ~45% to ensure exactly 2 cards per row */
+            width: 45%; 
+            min-width: 300px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 1px solid rgba(255,255,255,0.3);
+            transition: all 0.4s ease; [cite: 56]
+        }
+
+        .beach-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 4px solid #1abc9c;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .beach-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 121, 107, 0.3);
+            background: #ffffff;
+        }
+
+        .beach-card h3 {
+            margin: 10px 0;
+            color: #00796b;
+            font-size: 1.4em;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1abc9c;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.75em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .description {
+            font-size: 0.95em;
+            line-height: 1.5;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header-section">
+    <h1>Pristine Coastal Beaches</h1>
+    <p><i>Discover the golden shores of Coastal Karnataka</i></p>
+</div>
+
+<div class="container">
+    <div class="beach-card">
+        <img src="malpe.jpeg" alt="Malpe Beach">
+        <div class="card-content">
+            <span class="tag">Udupi Region</span>
+            <h3>Malpe Beach</h3>
+            <p class="description">Famous for its golden sand and the boat ride to the volcanic rocks of <i>St. Mary's Island</i>.</p>
+        </div>
+    </div>
+
+    <div class="beach-card">
+        <img src="kaup.jpeg" alt="Kaup Beach">
+        <div class="card-content">
+            <span class="tag">Udupi Region</span>
+            <h3>Kaup Beach</h3>
+            <p class="description">Home to the iconic 100-year-old lighthouse and stunning panoramic sunset views.</p>
+        </div>
+    </div>
+
+    <div class="beach-card">
+        <img src="panambor.jpeg" alt="Panambur Beach">
+        <div class="card-content">
+            <span class="tag">Mangalore Region</span>
+            <h3>Panambur Beach</h3>
+            <p class="description">The vibrant hub for international kite festivals and high-energy water sports.</p>
+        </div>
+    </div>
+
+    <div class="beach-card">
+        <img src="maravante.jpeg" alt="Maravanthe Beach">
+        <div class="card-content">
+            <span class="tag">Adventure</span>
+            <h3>Maravanthe</h3>
+            <p class="description">A unique world-class stretch where the <b>NH-66</b> runs between the Arabian Sea and the Souparnika River.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

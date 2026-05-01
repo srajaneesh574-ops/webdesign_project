@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coastal Heritage Story</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fffaf0;
+            color: #3e2723;
+        }
+
+        .header {
+            padding: 60px 20px;
+            text-align: center;
+            background: #d35400;
+            color: white;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+
+        .container { max-width: 1100px; margin: 40px auto; padding: 20px; }
+
+        /* The Story Row */
+        .story-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 80px;
+            gap: 50px;
+        }
+
+        /* Every second row will reverse (Image on Right) */
+        .story-row.reverse { flex-direction: row-reverse; }
+
+        .story-img {
+            flex: 1;
+            height: 350px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 30px;
+            box-shadow: 20px 20px 0px #edbb99;
+            transition: 0.4s;
+        }
+
+        .story-row:hover .story-img { transform: scale(1.02); box-shadow: 15px 15px 0px #d35400; }
+
+        .story-text { flex: 1; }
+
+        .story-text h2 {
+            font-size: 2.2em;
+            color: #d35400;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #edbb99;
+            display: inline-block;
+        }
+
+        /* Nested List Styling */
+        .culture-list { list-style: none; padding: 0; }
+        .culture-category { font-weight: bold; font-size: 1.2em; margin-top: 20px; color: #5d4037; }
+        
+        .sub-items {
+            margin-top: 10px;
+            padding-left: 15px;
+            border-left: 3px solid #edbb99;
+        }
+        .sub-items li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+        .sub-items b { color: #d35400; }
+
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Coastal Culture & Heritage</h1>
+        <p>A Journey through the Soul of Tulu Nadu</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="story-row">
+            <div class="story-img" style="background-image: url('food.jpeg');"></div>
+            <div class="story-text">
+                <h2>🍲 Culinary Soul</h2>
+                <ul class="culture-list">
+                    <li class="culture-category">Heritage Breakfast</li>
+                    <ul class="sub-items">
+                        <li><b>Neer Dosa:</b> Delicate rice crepes that represent the simplicity of coastal life.</li>
+                        <li><b>Pundi Gasi:</b> Steamed rice balls soaked in flavorful coconut gravy.</li>
+                    </ul>
+                    
+                    <li class="culture-category">Coastal Spices</li>
+                    <ul class="sub-items">
+                        <li><b>Kori Rotti:</b> The legendary spicy chicken curry with thin, crispy rice flakes.</li>
+                    </ul>
+                </ul>
+            </div>
+        </div>
+
+        <div class="story-row reverse">
+            <div class="story-img" style="background-image: url('yakshaghana.jpeg');"></div>
+            <div class="story-text">
+                <h2>🎭 Performance Arts</h2>
+                <ul class="culture-list">
+                    <li class="culture-category">Divine Dance</li>
+                    <ul class="sub-items">
+                        <li><b>Yakshagana:</b> A grand theatrical art form combining vibrant costumes and ancient mythology.</li>
+                        <li><b>Bhoota Kola:</b> A ritualistic spirit worship that connects the community to its ancestors.</li>
+                    </ul>
+                       <li class="culture-category">Local Power & Energy</li>
+<ul class="sub-items">
+    <li>
+        <b>Huli Vesha (Tiger Dance):</b> 
+        A high-energy folk dance where performers paint their bodies with tiger stripes. It represents <i>Agility and Devotion</i>, requiring dancers to perform acrobatic flips and tasks to the rhythmic beat of the 'Tashe' drums.
+    </li>
+    <li>
+        <b>Kambala:</b> 
+        The legendary buffalo race held in slushy paddy fields, showcasing the deep connection between the farming community and their livestock.
+    </li>
+</ul>
+
+                    </ul>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
